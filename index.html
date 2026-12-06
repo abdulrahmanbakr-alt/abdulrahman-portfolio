@@ -1,16 +1,20 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Abdulrahman Bakr | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Header -->
     <header>
         <h1>Abdulrahman Bakr</h1>
+
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
@@ -21,21 +25,25 @@
         </nav>
     </header>
 
+    <!-- Home -->
     <section id="home">
         <h2>Hello, I'm Abdulrahman</h2>
         <p>Aspiring Web Developer</p>
-        <a href="#about">Learn More</a>
+        <a href="#projects">View My Work</a>
     </section>
 
+    <!-- About -->
     <section id="about">
         <h2>About Me</h2>
+
         <p>
-            Hello! I'm Abdulrahman Bakr.
-            I'm learning web development and building websites
-            using HTML, CSS, and JavaScript.
+            I'm Abdulrahman Bakr, a beginner web developer learning
+            HTML, CSS, and JavaScript. I'm passionate about building
+            websites and improving my skills.
         </p>
     </section>
 
+    <!-- Skills -->
     <section id="skills">
         <h2>My Skills</h2>
 
@@ -61,71 +69,114 @@
         </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects">
         <h2>My Projects</h2>
 
         <div class="project-card">
             <h3>Personal Portfolio</h3>
-            <p>A personal website to introduce myself.</p>
+            <p>A personal website to introduce myself and showcase my work.</p>
         </div>
 
         <div class="project-card">
             <h3>Landing Page</h3>
-            <p>A simple and modern landing page.</p>
+            <p>A simple and responsive landing page.</p>
         </div>
 
         <div class="project-card">
             <h3>Calculator</h3>
-            <p>A calculator project using JavaScript.</p>
+            <p>A basic calculator built using web technologies.</p>
         </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact">
         <h2>Contact Me</h2>
 
-        <form class="contact-form"
-              action="https://formspree.io/f/xzegpzpw"
-              method="POST">
+        <form
+            class="contact-form"
+            action="https://formspree.io/f/xzegpzpw"
+            method="POST"
+        >
+            <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required
+            >
 
-            <input type="text" name="name"
-                   placeholder="Your Name" required>
+            <input
+                type="email"
+                name="email"
+                placeholder="Your Email"
+                required
+            >
 
-            <input type="email" name="email"
-                   placeholder="Your Email" required>
-
-            <textarea name="message"
-                      placeholder="Your Message"
-                      rows="5" required></textarea>
+            <textarea
+                name="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
 
             <button type="submit">Send Message</button>
         </form>
     </section>
 
+    <!-- Social Media & Contact -->
     <section id="social">
-        <h2>Social Media & Contact</h2>
-        <p>You can find me on these platforms:</p>
+        <h2>Connect With Me</h2>
+
+        <p>Feel free to connect with me through these platforms.</p>
 
         <div class="social-links">
-            <a href="https://www.instagram.com/YOUR_USERNAME/"
-               target="_blank" rel="noopener noreferrer">
+
+            <a
+                href="https://www.instagram.com/bvvkkr/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
                 Instagram
             </a>
 
-            <a href="https://www.tiktok.com/@9ill9_"
-               target="_blank" rel="noopener noreferrer">
+            <a
+                href="https://www.tiktok.com/@9ill9_"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
                 TikTok
             </a>
+
+            <a href="tel:+201005635848">
+                Phone Number
+            </a>
+
         </div>
     </section>
 
+    <!-- Footer -->
     <footer>
         <h3>Abdulrahman Bakr</h3>
+
         <p>Aspiring Web Developer</p>
+
+        <p>
+            <a
+                href="https://www.tiktok.com/@9ill9_"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+            >
+                TikTok
+            </a>
+        </p>
+
         <p class="copyright">
             © 2026 Abdulrahman Bakr. All Rights Reserved.
         </p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
